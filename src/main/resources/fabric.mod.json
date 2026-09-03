@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "plaincraft_spark_config_menu",
+  "version": "${version}",
+  "name": "PlainCraft Spark Config Menu",
+  "description": "Adds a session-only Spark background profiler switch that is forced off again on every game startup.",
+  "authors": ["Plain Craft"],
+  "environment": "*",
+  "entrypoints": {
+    "preLaunch": ["local.plaincraft.sparkconfig.SparkConfigPreLaunch"],
+    "modmenu": ["local.plaincraft.sparkconfig.SparkConfigModMenu"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "spark": "*"
+  },
+  "suggests": {
+    "modmenu": "*",
+    "cloth-config": "*"
+  },
+  "custom": {
+    "modmenu": {
+      "parent": "spark"
+    }
+  }
+}
